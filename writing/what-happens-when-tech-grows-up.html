@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Happens When Tech Grows Up · Janet Onyeche Audu</title>
+<meta name="description" content="First we were told to use GenAI everywhere. Now companies are capping it. On tokens, tokenmaxxing, and why consumption was never the same as value.">
+<meta property="og:title" content="What Happens When Tech Grows Up">
+<meta property="og:description" content="First we were told to use GenAI everywhere. Now companies are capping it. On tokens, tokenmaxxing, and why consumption was never the same as value.">
+<link rel="canonical" href="https://onyecheaudu.com/writing/what-happens-when-tech-grows-up.html">
+<meta property="og:url" content="https://onyecheaudu.com/writing/what-happens-when-tech-grows-up.html">
+<meta property="og:site_name" content="Janet Onyeche Audu">
+<meta property="og:type" content="article">
+<meta name="author" content="Janet Onyeche Audu">
+<meta property="article:published_time" content="2026-11-23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="page essay">
+  <a class="back" href="../index.html">← Janet Onyeche Audu</a>
+  <article>
+    <h1>What Happens When Tech Grows Up</h1>
+    <p class="meta">By Janet Onyeche Audu · <time datetime="2026-11-23">November 23, 2026</time> · 9 min read</p>
+
+    <p>When ChatGPT entered the mainstream, everyone was curious. It felt disruptive almost immediately. Some people couldn’t stop talking about it; others didn’t care much at all.</p>
+    <p>Among engineers, the use case seemed to make sense pretty quickly. I was using ChatGPT in the GPT-3.5 days and building apps with GPT. One was a <a href="https://medium.com/@janet.audu13/how-i-built-a-nutritional-plan-app-with-gpt-and-next-js-a-step-by-step-guide-4b58592b0ca6" target="_blank" rel="noopener">nutritional planner</a> that suggested food based on health condition and cuisine, which I wrote about on Medium. I also have engineer friends who had been experimenting with GPT models long before ChatGPT became mainstream. Tools like GitHub Copilot made the connection between generative AI and software development even more obvious.</p>
+    <p>Since then, the use cases have expanded into medicine, music, art, education, and almost everywhere else. Now we’re watching GenAI move into hardware too. That last one is an essay of its own. Maybe some of the hardware ideas we’ve tried before weren’t bad ideas, just early ones that arrived before they had the right “internal organs” to make them useful. GenAI may be giving some of them another chance. But I digress.</p>
+    <p>For the first few years, the message was simple: use it. Experiment with it. Find somewhere to put it.</p>
+    <p>Lately, I’ve been noticing a different conversation.</p>
+    <p>Now we’re talking about tokens.</p>
+    <p>I first noticed the shift through GitHub Copilot. In June 2025, GitHub introduced premium-request allowances and spending controls. Then, in 2026, it went further: Copilot moved to usage-based billing through GitHub AI Credits, with usage calculated from the input, output, and cached tokens consumed by the underlying models.</p>
+    <p>GitHub isn’t alone in confronting the economics of all this usage.</p>
+    <p>Uber provides an almost exaggerated example. The company reportedly encouraged engineers to use GenAI coding tools heavily, even ranking teams by total AI-tool usage on internal leaderboards, then burned through its entire 2026 AI coding-tools budget in four months, by April 2026.</p>
+    <p>More recently, Uber has been doing something different: routing work to cheaper models where they were sufficient, capping spending and context sizes, showing engineers their running costs, and changing how long prompts stayed cached. It reported more employees using frontier tools while cost per token fell, with total spend relatively stabilised since April.</p>
+    <p>And this isn’t just a Big Tech problem. Companies are experimenting with hard token ceilings, role-based allowances, and softer usage thresholds as they work out how much GenAI consumption different kinds of work actually need.</p>
+    <p>This is where I started wondering whether we’re watching GenAI grow up.</p>
+    <p>At first, the push was simple: get everyone using it. Use it more, use it everywhere, do not get left behind.</p>
+    <p>Now the same companies are putting limits on it. Caps, budgets, cheaper models by default, routing by cost.</p>
+    <p>Maybe a technology starts growing up when the people who told us to use more of it start asking us to justify how much we use.</p>
+    <figure class="dia" aria-label="The progression from access to value">
+  <ol class="dia-steps">
+    <li><span>01</span>Access</li><li><span>02</span>Adoption</li><li><span>03</span>Consumption</li><li><span>04</span>Economics</li><li class="hl"><span>05</span>Value</li>
+  </ol>
+  <figcaption>The progression: from getting access to a technology, to asking what it produces.</figcaption>
+</figure>
+    <h2>We’ve seen this before</h2>
+    <p>We’ve seen this before, just not with tokens.</p>
+    <p>Cloud computing didn’t start out as a cost problem. It started out as a relief.</p>
+    <p>Before cloud, getting infrastructure was slow and deliberate by necessity. If you wanted servers, you had to ask for them, justify them, buy them, and wait for them. That process was frustrating, but it had one hidden benefit: it forced a decision before the spending happened.</p>
+    <p>Cloud changed the question. It was no longer, “How do we procure enough infrastructure?” It became, “What could we build if infrastructure was just there whenever we needed it?”</p>
+    <p>And engineers did what engineers do when you remove a constraint. They built.</p>
+    <p>They also spun up instances and forgot about them. They kept environments running that nobody used. They stored things nobody went back for, duplicated things just in case, and chose the bigger option because choosing the smaller one required more thought.</p>
+    <p>None of that meant cloud was a bad idea. It meant elasticity had a side effect: when a resource becomes easy to consume, we stop noticing that we’re consuming it.</p>
+    <p>Making something easy to use is not the same as making that use valuable. Removing friction also removes the moment when you had to pause and ask whether you needed something, in what size, and for how long.</p>
+    <p>FinOps didn’t emerge because cloud failed. It emerged because cloud worked, at scale, without enough visibility. Somebody had to answer questions that sounded basic but suddenly weren’t: Who is spending this? On what? For which product? And what are we getting for it?</p>
+    <p>At its best, that work was never just about cutting costs. It was about putting cost into the room where engineering decisions were being made, while those decisions could still be changed. Not waiting for a finance report a month later.</p>
+    <p>That meant looking beyond the total bill to unit economics: cost per customer, per transaction, per feature.</p>
+    <p>An expensive system can be worth it. A cheap system that delivers nothing is still waste.</p>
+    <p>Tokens are starting to look like the same kind of resource. One prompt feels almost free. One agent run feels abstract. You don’t watch tokens leave the way you watch money leave an account. But across thousands of engineers running longer sessions, abstract stops being cheap very quickly.</p>
+    <p>That’s probably why it doesn’t surprise me that the FinOps Foundation has expanded its focus beyond cloud to the value of technology more broadly, with AI spending now inside that picture. In its 2026 State of FinOps, 98% of organisations surveyed said they were managing AI spend, up from 31% two years earlier.</p>
+    <p>The discipline is following the consumption.</p>
+    <p>So maybe the pattern is this: we make something abundant, celebrate how much we’re using, discover that abundance still has a bill attached, and slowly get more serious about what that consumption produces.</p>
+    <p>Which makes what happened next even stranger.</p>
+    <p>If cloud had already taught us not to confuse consumption with value, why did we start ranking engineers by how many tokens they used?</p>
+    <figure class="dia" aria-label="Cloud compared with GenAI">
+  <table class="dia-table">
+    <thead><tr><th></th><th>Cloud</th><th>GenAI</th></tr></thead>
+    <tbody>
+      <tr><th>What got easy</th><td>Infrastructure on demand</td><td>Intelligence on demand</td></tr>
+      <tr><th>Unit consumed</th><td>Instances, storage, compute hours</td><td>Input, output and cached tokens</td></tr>
+      <tr><th>Quiet waste</th><td>Idle instances, forgotten environments</td><td>Oversized models, excess context, long agent runs</td></tr>
+      <tr><th>The response</th><td>FinOps, budgets, rightsizing</td><td>Caps, allowances, routing by cost</td></tr>
+      <tr><th>The real question</th><td>Cost per customer, transaction, feature</td><td>Cost per successful task</td></tr>
+    </tbody>
+  </table>
+  <figcaption>Cloud and GenAI: the same pattern, a different unit.</figcaption>
+</figure>
+    <h2>Tokenmaxxing, or measuring the wrong thing again</h2>
+    <p>That is how you get a word like tokenmaxxing.</p>
+    <p>Tokenmaxxing is treating token consumption as if it were productivity. The more tokens an engineer burns, the more they must be doing. The more a team uses, the more AI-first it must be.</p>
+    <p>I understand how we got here. In the adoption phase, usage was a useful signal. If nobody was using the tools, you had a different problem. Companies were worried about falling behind, and the easiest way to show that people were experimenting was to count how much they used.</p>
+    <p>The trouble starts when a measure of adoption becomes a measure of performance.</p>
+    <p>A token measures consumption, not whether the resulting work was correct, useful, merged, or still in production a week later.</p>
+    <p>Put a leaderboard on that consumption and you shouldn’t be surprised by the incentives. Bigger models for smaller problems. More context than a task needs. Longer agent runs, more versions, more sessions.</p>
+    <p>The system is rewarding volume.</p>
+    <figure class="dia" aria-label="The tokenmaxxing loop">
+  <ol class="dia-loop">
+    <li>Leaderboard rewards token usage</li>
+    <li>Bigger models, more context, longer runs</li>
+    <li>Token count rises</li>
+    <li>Rising count reads as productivity</li>
+  </ol>
+  <p class="dia-loop__back">↻ and the loop repeats</p>
+  <figcaption>The tokenmaxxing loop: when the system rewards volume, it gets volume.</figcaption>
+</figure>
+    <p>I don’t think most engineers were cynically gaming this. I think they were responding to the signal they were given: use AI more, prove you’re using it, don’t be the person who gets left behind.</p>
+    <p>If an organisation celebrates consumption, people will optimise for consumption. That isn’t a people problem. It’s a measurement problem.</p>
+    <p>We’ve made this mistake before too, and not just with cloud.</p>
+    <p>Bret Taylor tells a story from old Apple folklore that I keep coming back to. Engineers working on the Lisa were asked to report how many lines of code they had written each week. Bill Atkinson reported −2,000. He had rewritten part of QuickDraw to run almost six times faster while removing about 2,000 lines of code.</p>
+    <p>It was his way of saying: the thing you’re counting has very little to do with my value.</p>
+    <p>Taylor’s point is simple. You don’t pay engineers for how many keystrokes they make. If you did, you’d get longer functions doing the same job, not better software.</p>
+    <p>Tokens are the same trap, just with a bill attached.</p>
+    <p>An engineer who scopes a problem well, chooses a cheaper model, writes a precise prompt, and gets the task done in one pass can look less productive on a token leaderboard than someone who throws the entire codebase at a frontier model three times.</p>
+    <p>On paper, one of them is winning. In reality, I know which one I’d want on my team.</p>
+    <p>The message from leadership started changing too.</p>
+    <p>Microsoft’s Jay Parikh told engineers, “Tokenmaxxing is not what we are optimizing for,” and, more importantly, “We are not optimizing for fewer tokens. We are optimizing for more impact per token.”</p>
+    <p>Uber’s President and COO, Andrew Macdonald, described the deeper difficulty: even with all that usage, it was hard to draw a line between the spending and producing, in his example, “like 25 percent more useful consumer features.”</p>
+    <p>That isn’t really a complaint about price. It’s a complaint about a missing link.</p>
+    <p>If you can’t connect what you consumed to what you produced, the adoption chart can’t make the case for you.</p>
+    <p>So what should we count instead?</p>
+    <p>Harder, slower things, unfortunately.</p>
+    <p>Did the feature ship, and did it stay shipped? Did the generated code survive review and the next sprint without being rewritten? Did cycle time actually fall? What did a successful task cost, not just an attempted one?</p>
+    <p>Those questions don’t fit neatly on a daily leaderboard. They require judgement, which is probably why we reached for tokens in the first place. Tokens are available immediately, and they go up in a satisfying way. Value takes longer to establish.</p>
+    <p>But that delay doesn’t make tokens a substitute.</p>
+    <p>Engineers and finance teams will still need to understand token consumption, just as they need to understand cloud costs and bandwidth. It just stops being the achievement.</p>
+    <p>You don’t frame your cloud bill. You shouldn’t frame your token count either.</p>
+    <figure class="dia" aria-label="Consumption is not value">
+  <div class="dia-cols">
+    <div><h3>Consumption</h3><ul><li>Tokens burned</li><li>Sessions and prompts</li><li>Agent runs</li><li>Model size used</li></ul></div>
+    <div class="hl"><h3>Value</h3><ul><li>Shipped, and stayed shipped</li><li>Code that survived review</li><li>Cycle time that actually fell</li><li>Cost per successful task</li></ul></div>
+  </div>
+  <figcaption>Consumption is not value. Count the harder, slower things.</figcaption>
+</figure>
+    <h2>Paying for the outcome, not the token</h2>
+    <p>The same question shows up in how we pay for AI.</p>
+    <p>Bret Taylor argues for paying agents for outcomes rather than usage. The customer is buying a completed job, not the number of tokens it took to finish it.</p>
+    <p>That doesn’t make every outcome easy to define or price. But it brings us back to the same question: what did all that consumption actually get us?</p>
+    <p>Inside an engineering team, that shift matters too. The engineer who finishes with fewer tokens stops looking like someone who isn’t using AI enough. The team that ships with a smaller, cheaper model stops looking like a team that isn’t trying hard enough.</p>
+    <p>Efficiency becomes part of the achievement, rather than something the leaderboard penalises.</p>
+    <p>There’s a fair pushback here: a rising bill isn’t always a sign of waste.</p>
+    <p>Sometimes it means the thing is working. Cheaper tokens may make useful work possible that wasn’t worthwhile before.</p>
+    <p>So growing up can’t simply mean spending less. It has to mean getting more deliberate about when the spending is worth it.</p>
+    <p>The limits matter because they force that decision back into the room.</p>
+    <p>I think this is the growing-up part.</p>
+    <p>A young technology gets measured by how much of it we can use. A more mature one gets measured by what it helps us finish.</p>
+    <p>First they wanted everyone to use it. Now they are putting limits on it.</p>
+    <p>Maybe that isn’t a loss of faith in the technology. Maybe it’s what happens when using it stops being enough.</p>
+    <p>What did it produce?</p>
+  </article>
+  <footer>Views are my own and do not represent my employer. · <a href="../index.html">More writing</a></footer>
+</main>
+</body>
+</html>
