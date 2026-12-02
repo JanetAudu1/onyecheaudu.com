@@ -61,3 +61,5 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid #e6dfd3;color:#8a8a
 .builds h3{font-size:19px;font-weight:600;margin:0 0 4px;color:#1d4e4a}
 .builds p{margin:0 0 6px}
 .builds .links{font-size:16px;color:#8a8a8a;margin:0}
+
+.nav{margin:-24px 0 48px;font-size:16px;color:#8a8a8a}.nav a{color:#1d4e4a}.more{margin-top:14px;font-size:16px}html{scroll-behavior:smooth}
